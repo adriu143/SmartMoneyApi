@@ -1,0 +1,6 @@
+@SmartMoneyApi_HostAddress = http://localhost:5228
+
+GET {{SmartMoneyApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
